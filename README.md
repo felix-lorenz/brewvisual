@@ -42,9 +42,9 @@ Prefer a direct download? [Download the DMG](https://github.com/felix-lorenz/bre
 
 *Menu-bar icon in BrewVisual 0.13.0 with eight available updates.*
 
-<img src="assets/screenshots/menu-bar-overlay.png?v=e23308cf36a7" alt="BrewVisual 0.13.0 menu-bar popover during a bulk upgrade" width="402">
+<img src="assets/screenshots/menu-bar-overlay.png?v=56db305c394c" alt="BrewVisual 0.18.0 menu-bar popover showing eight available updates" width="369">
 
-*The menu-bar popover during a bulk upgrade in BrewVisual 0.13.0.*
+*The menu-bar popover in BrewVisual 0.18.0 with eight available updates.*
 
 ## Permissions
 
